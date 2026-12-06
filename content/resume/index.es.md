@@ -31,9 +31,14 @@ layoutBackgroundHeaderSpace: false
 <img src="/img/logos/ivb.png" class="float-right ml-4 mb-2 h-14 rounded shadow-sm" />
 {{< /timelineItem >}}
 
-{{< timelineItem icon="x" header="Instituto de Biología de Vertebrados, Academia de Ciencias Checa" badge="2020-2024" subheader="Investigador Postdoctoral" md=true >}}
+{{< timelineItem icon="x" header="Instituto de Biología de Vertebrados, Academia de Ciencias Checa" badge="2022-2024" subheader="Investigador Postdoctoral" md=true >}}
+**Ubicación:** Studenec, CZ — [Sitio web](https://www.ivb.cz/en/) 
+<img src="/img/logos/ivb.png" class="float-right ml-4 mb-2 h-14 rounded shadow-sm" />
+{{< /timelineItem >}}
+
+{{< timelineItem icon="x" header="Instituto de Biología de Vertebrados, Academia de Ciencias Checa" badge="2020-2022" subheader="Investigador postdoctoral PPLZ" md=true >}}
 **Ubicación:** Studenec, CZ — [Sitio web](https://www.ivb.cz/en/)   
-**Financiación (2020-2022):** contrato postdoctoral de la Academia de Ciencias Checa (PPLZ, *Program podpory perspektivních lidských zdrojů*; ref. L200932051), "Effects of climate change in newt species". Convocatoria competitiva; 24 meses.
+**Financiación:** contrato postdoctoral de la Academia de Ciencias Checa (PPLZ, *Program podpory perspektivních lidských zdrojů*; ref. L200932051), "Effects of climate change in newt species". Convocatoria competitiva; 24 meses.
 <img src="/img/logos/ivb.png" class="float-right ml-4 mb-2 h-14 rounded shadow-sm" />
 {{< /timelineItem >}}
 

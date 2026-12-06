@@ -31,9 +31,14 @@ layoutBackgroundHeaderSpace: false
 <img src="/img/logos/ivb.png" class="float-right ml-4 mb-2 h-14 rounded shadow-sm" />
 {{< /timelineItem >}}
 
-{{< timelineItem icon="x" header="Ornodunen Biologia Institutua, Txekiako Zientzia Akademia" badge="2020-2024" subheader="Doktoretza ondoko ikertzailea" md=true >}}
+{{< timelineItem icon="x" header="Ornodunen Biologia Institutua, Txekiako Zientzia Akademia" badge="2022-2024" subheader="Doktoretza ondoko ikertzailea" md=true >}}
 **Kokalekua:** Studenec, CZ — [Webgunea](https://www.ivb.cz/en/)   
-**Finantzaketa (2020-2022):** Txekiako Zientzia Akademiaren doktoretza ondoko kontratua (PPLZ, *Program podpory perspektivních lidských zdrojů*; erref. L200932051), "Effects of climate change in newt species". Deialdi lehiakorra; 24 hilabete.
+<img src="/img/logos/ivb.png" class="float-right ml-4 mb-2 h-14 rounded shadow-sm" />
+{{< /timelineItem >}}
+
+{{< timelineItem icon="x" header="Ornodunen Biologia Institutua, Txekiako Zientzia Akademia" badge="2020-2022" subheader="PPLZ doktoretza ondoko ikertzailea" md=true >}}
+**Kokalekua:** Studenec, CZ — [Webgunea](https://www.ivb.cz/en/)   
+**Finantzaketa:** Txekiako Zientzia Akademiaren doktoretza ondoko kontratua (PPLZ, *Program podpory perspektivních lidských zdrojů*; erref. L200932051), "Effects of climate change in newt species". Deialdi lehiakorra; 24 hilabete.
 <img src="/img/logos/ivb.png" class="float-right ml-4 mb-2 h-14 rounded shadow-sm" />
 {{< /timelineItem >}}
 

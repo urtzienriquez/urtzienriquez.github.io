@@ -31,9 +31,14 @@ layoutBackgroundHeaderSpace: false
 <img src="/img/logos/ivb.png" class="float-right ml-4 mb-2 h-14 rounded shadow-sm" />
 {{< /timelineItem >}}
 
-{{< timelineItem icon="x" header="Institute of Vertebrate Biology, Czech Academy of Sciences" badge="2020-2024" subheader="Post-Doctoral Researcher" md=true >}}
+{{< timelineItem icon="x" header="Institute of Vertebrate Biology, Czech Academy of Sciences" badge="2022-2024" subheader="Post-Doctoral Researcher" md=true >}}
+**Location:** Studenec, CZ — [Website](https://www.ivb.cz/en/) 
+<img src="/img/logos/ivb.png" class="float-right ml-4 mb-2 h-14 rounded shadow-sm" />
+{{< /timelineItem >}}
+
+{{< timelineItem icon="x" header="Institute of Vertebrate Biology, Czech Academy of Sciences" badge="2020-2022" subheader="PPLZ Postdoctoral Fellow" md=true >}}
 **Location:** Studenec, CZ — [Website](https://www.ivb.cz/en/)   
-**Funding (2020-2022):** Czech Academy of Sciences postdoctoral fellowship (PPLZ, *Program podpory perspektivních lidských zdrojů*; ref. L200932051), "Effects of climate change in newt species". Competitive call; 24 months.
+**Funding:** Czech Academy of Sciences postdoctoral fellowship (PPLZ, *Program podpory perspektivních lidských zdrojů*; ref. L200932051), "Effects of climate change in newt species". Competitive call; 24 months.
 <img src="/img/logos/ivb.png" class="float-right ml-4 mb-2 h-14 rounded shadow-sm" />
 {{< /timelineItem >}}
 
